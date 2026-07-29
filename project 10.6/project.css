@@ -1,0 +1,26 @@
+.header {
+    background-color: #333;
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+.profile {
+    width: 120px;
+    height: 120px;
+    border-radius: 80%;
+    object-fit: cover;
+    display: block;
+    border: 3px solid white;  /* white ring looks clean on dark header */
+}
+
+.div1 a {
+    color: white;           
+        text-decoration: none;  
+        margin: 0 8px;          
+    
+}
+
+.div1 a:hover {
+    color: rgb(33, 0, 243);  /* Your hover color from screenshot */
+    text-decoration: none;
+}
